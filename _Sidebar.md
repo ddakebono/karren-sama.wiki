@@ -1,0 +1,1 @@
+[Role Rolling](https://github.com/ripxfrostbite/karren-sama/wiki/Adding-the-bot#role-rolling)
