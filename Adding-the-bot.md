@@ -10,6 +10,7 @@ Rolling for roles is one of the more unique features of this bot, by adding spec
 
 This feature requires the most setup, first off, you'll need to add some lotto roles, like this.
 ![Ex3](http://potato.moe/uploads/botwiki/Discord_2017-12-30_20-46-52.png)
+
 The important part of the role is the name, all roles that can be rolled for must start with "lotto-", anything after that doesn't matter.
 
 Second part is the position of these roles, you'll want them to be above other roles that have colours so that the lotto roles colour will override others, you can also disable colours of other roles if you want.
