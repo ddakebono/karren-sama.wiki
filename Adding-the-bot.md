@@ -1,6 +1,6 @@
 So, you want to add Karren-sama to your discord.
 
-It's pretty easy, you just need to go to [this link](https://discordapp.com/api/oauth2/authorize?client_id=166675803843723264&scope=bot&permissions=0)
+You cannot currently add the bot.
 
 Now that you've done that the bot should have joined your discord, we've got a bit of setup to do to take full advantage of the bots "useful" features. Feel free to skip them if you don't wish to use them, the commands will be useless if nothing is setup.
 
